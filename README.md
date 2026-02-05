@@ -112,13 +112,9 @@ You can easily customize the game by modifying:
 - [ ] Add player statistics (win/loss history)
 - [ ] Create a GUI version using Swing or JavaFX
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
 ## 👨‍💻 Author
 
-Created as a fun Java learning project.
+Created as a fun Java learning project by Jatin Pathania.
 
 ## 🤝 Contributing
 
